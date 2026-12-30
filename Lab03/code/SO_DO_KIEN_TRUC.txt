@@ -1,0 +1,31 @@
+LAB 03 - SO DO KIEN TRUC 3 LUONG
+
+             [ CHUONG TRINH CHINH ]
+                      |
+       Tao 3 hang doi nhan thong diep
+                      |
+         +------------+------------+
+         |            |            |
+      Queue P0     Queue P1     Queue P2
+         |            |            |
+         v            v            v
+    +----------+ +----------+ +----------+
+    | Thread P0| | Thread P1| | Thread P2|
+    | Lamport  | | Lamport  | | Lamport  |
+    | Vector[3]| | Vector[3]| | Vector[3]|
+    +----------+ +----------+ +----------+
+         |            |            |
+         +------------+------------+
+                      |
+           [ HANG DOI GHI LOG ]
+                      |
+                      v
+                Man hinh CMD
+
+Giai thich:
+- Moi luong chi doc/sua dong ho cua chinh no.
+- Tin nhan gui giua cac luong thong qua queue.Queue.
+- Tin gui kem timestamp Lamport va ban sao Vector Clock.
+- Khi nhan, luong cap nhat Lamport va ghep Vector bang max().
+- Neu hai Vector khong so sanh duoc, in CONFLICT DETECTED.
+- Khi tat ca da gui xong, cac luong nhan het tin con lai va ket thuc.
