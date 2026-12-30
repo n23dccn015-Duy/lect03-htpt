@@ -10,26 +10,7 @@ Học viện Công nghệ Bưu chính Viễn thông - Phân viện Thành phố 
 
 Cho ba luồng P0, P1, P2 trao đổi qua hàng đợi an toàn cho nhiều luồng. Mỗi luồng tự sinh sự kiện nội bộ, gửi và nhận, cập nhật Lamport cùng vector ba phần tử. Ghi lại các sự kiện và phát hiện hai vector đồng thời trước khi hợp nhất.
 
-[Mã nguồn](Lab03/code/) · [Nhật ký chạy](Lab03/console_trace.txt) · [Bài tập và lời giải](B%C3%A0i%20t%E1%BA%ADp.docx)
-
-<details>
-<summary>Đề bài gốc và tiêu chí chấm · Nhóm 1, dòng 7 trong bảng giao bài</summary>
-
-**Logical Clock Simulator**<br>
-Python 3, Java, or Go (Threads + Queues)
-
-3 concurrent thread processes (P0, P1, P2) communicating via thread-safe queues with Lamport & Vector clocks.
-
-Executable source code, event execution log showing Lamport/Vector updates & conflicts.
-
-- Lamport Clock Update Mechanics (25%): Correct max() and increment handling on local, send, and receive events.
-- Vector Clock Merge Logic (35%): Correct component-wise max merge across size-3 integer arrays.
-- Concurrency Conflict Detection (20%): Accurate evaluation of vector concurrency operator (||) and conflict logging.
-- Code Quality & Logging Transparency (20%): Clean multi-threaded synchronization and detailed output traces.
-
-</details>
-
-Nội dung thực hành theo tài liệu Lecture 03, trang 51–53 của tệp PDF.
+[Mã nguồn](Lab03/code/) · [Nhật ký chạy](Lab03/console_trace.txt) · [Bài tập và lời giải](B%C3%A0i%20t%E1%BA%ADp.pdf)
 
 ## Cài đặt và chạy
 
